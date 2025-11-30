@@ -1,0 +1,21 @@
+# Updated DH parameters (theta_offset (rad), a (m), alpha (rad), d (m), beta (rad))
+# delta values (same order) are also shown
+
+joint 1 UPDATED: theta=1.570796329, a=-0.000000000, alpha=1.570796327, d=0.889159000, beta=1.570796325
+joint 1 DELTA: dtheta=1.570796329, da=-0.000000000, dalpha=0.000000000, dd=0.800000000, dbeta=1.570796325
+
+joint 2 UPDATED: theta=-0.000000001, a=-0.425000000, alpha=0.000000000, d=0.034366604, beta=0.000000001
+joint 2 DELTA: dtheta=-0.000000001, da=0.000000000, dalpha=0.000000000, dd=0.034366604, dbeta=0.000000001
+
+joint 3 UPDATED: theta=3.141592655, a=-0.392250000, alpha=0.000000000, d=-0.048248883, beta=3.141592652
+joint 3 DELTA: dtheta=3.141592655, da=-0.000000000, dalpha=0.000000000, dd=-0.048248883, dbeta=3.141592652
+
+joint 4 UPDATED: theta=-3.141592650, a=0.000000000, alpha=1.570796327, d=0.123032279, beta=-3.141592657
+joint 4 DELTA: dtheta=-3.141592650, da=0.000000000, dalpha=0.000000000, dd=0.013882279, dbeta=-3.141592657
+
+joint 5 UPDATED: theta=0.000000000, a=-0.000000000, alpha=-1.570796327, d=0.094650000, beta=-0.000000000
+joint 5 DELTA: dtheta=0.000000000, da=-0.000000000, dalpha=-0.000000000, dd=0.000000000, dbeta=-0.000000000
+
+joint 6 UPDATED: theta=0.000000001, a=-0.000000000, alpha=0.000000000, d=0.082300000, beta=-0.000000001
+joint 6 DELTA: dtheta=0.000000001, da=-0.000000000, dalpha=0.000000000, dd=-0.000000000, dbeta=-0.000000001
+

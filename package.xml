@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ur_sim</name>
+  <version>0.0.0</version>
+  <description>TODO: Package description</description>
+  <maintainer email="hieuthns@todo.todo">hieuthns</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>xacro</depend>
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>moveit_ros_planning_interface</depend>
+  <depend>sensor_msgs</depend>
+
+  <!-- <build_depend>moveit_ros_robot_model</build_depend>
+  <exec_depend>moveit_ros_robot_model</exec_depend> -->
+
+  <!-- <build_depend>moveit_core</build_depend>
+  <exec_depend>moveit_core</exec_depend> -->
+
+  <depend>shape_msgs</depend>
+  <depend>moveit_core</depend>
+
+  <depend>robot_model_loader</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <gazebo_ros gazebo_model_path = "/home/hieuthns/ros2_ws/install/ur_sim/share/"/>
+    <gazebo_ros gazebo_model_path = "/home/hieuthns/ros2_ws/install/robotiq_description/share/"/>
+  </export>
+</package>
